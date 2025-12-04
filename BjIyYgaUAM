@@ -1,0 +1,18 @@
+```python
+import random
+
+def random_sentence():
+    subjects = ["I", "You", "He", "She", "They"]
+    verbs = ["eat", "sleep", "work", "play", "study"]
+    objects = ["apple", "book", "music", "game", "math"]
+
+    subject = random.choice(subjects)
+    verb = random.choice(verbs)
+    object = random.choice(objects)
+
+    sentence = f"{subject} {verb} {object}."
+    return sentence
+
+for _ in range(10):
+    print(random_sentence())
+```
